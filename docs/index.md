@@ -43,6 +43,7 @@
 | 14-Nov-2026: | [The Books of Heaven: What Has God Written About Your Life?](lesson-2026-11-14.md) |
 | 21-Nov-2026: | [Growing Together, Not Apart (Ecclesiastes 4:9-12)](lesson-2026-11-21.md) |
 | 28-Nov-2026: | [The End of the Age: Armor Up and Guard Your Conscience (1 Timothy 4:1-2)](lesson-2026-11-28.md) |
+| 05-Dec-2026: | [Walking in the Spirit: Only Those Who Pay Attention Know This (Galatians 5:16)](lesson-2026-12-05.md) |
 
 
 
